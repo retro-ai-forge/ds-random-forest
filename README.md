@@ -24,7 +24,7 @@ Same procedure as last time...
 Use the requirements file in this repo to create a new environment. You can either run `make setup` (make sure to activate the environment after the installation) or the following commands.
 
 ```BASH
-pyenv local 3.8.5
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
