@@ -50,7 +50,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     pip install -r requirements.txt
     ```
 
-    For `Git-Bash` CLI :
+    For `Git-bash` CLI :
     ```
     python -m venv .venv
     source .venv/Scripts/activate
