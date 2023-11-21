@@ -63,3 +63,10 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     ```Bash
     python.exe -m pip install --upgrade pip
     ```
+    
+The data used in this notebook is saved in a `.zip` file. To unzip it, copy the block below into your terminal:
+
+```Bash
+unzip data.zip
+```
+
