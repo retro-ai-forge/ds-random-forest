@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-random-forest/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-random-forest/actions/workflows/workflow-02.yml)
+
 # Random Forest
 
 In this repo we will have a look at various topics related to random forest.
